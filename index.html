@@ -1399,7 +1399,14 @@
         <label id="passwordLabel" for="passwordInput">الرقم السري</label>
         <input id="passwordInput" type="password" autocomplete="current-password" minlength="8" placeholder="8 أحرف على الأقل" required>
       </div>
-      <button id="authSubmit" class="btn primary" type="submit">تسجيل الدخول</button>
+      <button id="authSubmit" class="btn primary" type="submit">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-left:6px;margin-right:-2px">
+          <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <polyline points="10 17 15 12 10 7"/>
+          <line x1="15" y1="12" x2="3" y2="12"/>
+        </svg>
+        تسجيل الدخول
+      </button>
       <div id="authError" class="auth-error" role="alert" aria-live="polite"></div>
     </form>
     <div id="adminOnlyNote" class="auth-switch">الحسابات الجديدة ينشئها مسؤول النظام فقط</div>
