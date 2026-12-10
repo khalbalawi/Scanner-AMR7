@@ -135,63 +135,63 @@
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--r-xl);
-    padding: 28px 24px 24px;
+    padding: 20px 28px 28px;
     box-shadow: var(--shadow-auth);
   }
 
+  .auth-header-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
   .lang-toggle {
-    position: absolute;
-    top: 20px;
-    left: 20px;
     border: 1.5px solid var(--border);
     background: var(--surface-2);
-    color: var(--blue);
+    color: var(--accent);
     border-radius: var(--r-sm);
-    padding: 5px 10px;
-    font: 600 11px 'JetBrains Mono', monospace;
+    padding: 5px 12px;
+    font: 600 11px 'Cairo', sans-serif;
     cursor: pointer;
     direction: ltr;
-    letter-spacing: .05em;
+    letter-spacing: .04em;
     transition: border-color .15s, background .15s;
   }
   .lang-toggle:hover { border-color: var(--accent); background: var(--accent-light); }
 
+  .auth-logo {
+    width: 42px;
+    height: 42px;
+    background: var(--accent);
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 14px rgba(27,58,107,.30);
+  }
+
   .auth-brand {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding-bottom: 20px;
-    margin-bottom: 20px;
+    text-align: center;
+    padding-bottom: 22px;
+    margin-bottom: 22px;
     border-bottom: 1px solid var(--border);
   }
 
-  .auth-logo {
-    width: 46px;
-    height: 46px;
-    background: var(--accent);
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    color: #fff;
-    font-weight: 800;
-    font-size: 15px;
-    letter-spacing: .02em;
-    flex-shrink: 0;
-    box-shadow: 0 4px 12px rgba(27,58,107,.35);
-  }
-
   .auth-brand h1 {
-    font-size: 18px;
-    font-weight: 700;
-    letter-spacing: -.02em;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.01em;
     color: var(--text);
+    line-height: 1.2;
   }
   .auth-brand p {
-    font-size: 11px;
+    font-size: 12px;
+    font-weight: 500;
     color: var(--text-3);
-    font-family: 'JetBrains Mono', monospace;
-    letter-spacing: .06em;
-    margin-top: 2px;
+    font-family: 'Cairo', sans-serif;
+    letter-spacing: .05em;
+    margin-top: 4px;
   }
 
   .auth-title {
@@ -1372,9 +1372,7 @@
 <body>
 <section id="authView" class="auth-shell">
   <div class="auth-card">
-    <button id="authLangBtn" class="lang-toggle" type="button">English</button>
-    <div class="page-heading">Field Support</div>
-    <div class="auth-brand">
+    <div class="auth-header-bar">
       <div class="auth-logo">
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect x="2" y="2" width="7" height="7" rx="2" fill="white" opacity=".95"/>
@@ -1383,7 +1381,12 @@
           <rect x="13" y="13" width="7" height="7" rx="2" fill="white" opacity=".95"/>
         </svg>
       </div>
-      <div><h1 id="authBrandTitle">جرد الأصول التقنية</h1><p>Tech Asset Inventory</p></div>
+      <button id="authLangBtn" class="lang-toggle" type="button">English</button>
+    </div>
+    <div class="page-heading">Field Support</div>
+    <div class="auth-brand">
+      <h1 id="authBrandTitle">جرد الأصول التقنية</h1>
+      <p>Tech Asset Inventory</p>
     </div>
     <h2 id="authTitle" class="auth-title">تسجيل الدخول</h2>
     <p id="authNote" class="auth-note">ادخل إلى سجلات أجهزتك المحفوظة</p>
