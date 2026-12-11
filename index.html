@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>جرد الأجهزة | Asset Scanner</title>
+<title>جرد الأصول التقنية | Tech Asset Inventory</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
 <script src="config.js"></script>
@@ -833,8 +833,8 @@
     <button id="authLangBtn" class="lang-toggle" type="button">English</button>
     <div class="page-heading">Field Support</div>
     <div class="auth-brand">
-      <div class="auth-logo" role="img" aria-label="جرد الأجهزة"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5.5A2.5 2.5 0 0 1 5.5 3H8M16 3h2.5A2.5 2.5 0 0 1 21 5.5V8M21 16v2.5a2.5 2.5 0 0 1-2.5 2.5H16M8 21H5.5A2.5 2.5 0 0 1 3 18.5V16"/><path d="M12 6.8l4.6 2.6v5.2L12 17.2l-4.6-2.6V9.4z"/><path d="M7.4 9.4L12 12l4.6-2.6M12 12v5.2"/></svg></div>
-      <div><h1 id="authBrandTitle">جرد الأجهزة</h1><p>Asset Scanner</p></div>
+      <div class="auth-logo" role="img" aria-label="جرد الأصول التقنية"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5.5A2.5 2.5 0 0 1 5.5 3H8M16 3h2.5A2.5 2.5 0 0 1 21 5.5V8M21 16v2.5a2.5 2.5 0 0 1-2.5 2.5H16M8 21H5.5A2.5 2.5 0 0 1 3 18.5V16"/><path d="M12 6.8l4.6 2.6v5.2L12 17.2l-4.6-2.6V9.4z"/><path d="M7.4 9.4L12 12l4.6-2.6M12 12v5.2"/></svg></div>
+      <div><h1 id="authBrandTitle">جرد الأصول التقنية</h1><p>Tech Asset Inventory</p></div>
     </div>
     <h2 id="authTitle" class="auth-title">تسجيل الدخول</h2>
     <p id="authNote" class="auth-note">ادخل إلى سجلات أجهزتك المحفوظة</p>
@@ -861,10 +861,10 @@
   <div class="page-heading">Field Support</div>
   <header>
     <div class="brand">
-      <div class="logo" role="img" aria-label="جرد الأجهزة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5.5A2.5 2.5 0 0 1 5.5 3H8M16 3h2.5A2.5 2.5 0 0 1 21 5.5V8M21 16v2.5a2.5 2.5 0 0 1-2.5 2.5H16M8 21H5.5A2.5 2.5 0 0 1 3 18.5V16"/><path d="M12 6.8l4.6 2.6v5.2L12 17.2l-4.6-2.6V9.4z"/><path d="M7.4 9.4L12 12l4.6-2.6M12 12v5.2"/></svg></div>
+      <div class="logo" role="img" aria-label="جرد الأصول التقنية"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5.5A2.5 2.5 0 0 1 5.5 3H8M16 3h2.5A2.5 2.5 0 0 1 21 5.5V8M21 16v2.5a2.5 2.5 0 0 1-2.5 2.5H16M8 21H5.5A2.5 2.5 0 0 1 3 18.5V16"/><path d="M12 6.8l4.6 2.6v5.2L12 17.2l-4.6-2.6V9.4z"/><path d="M7.4 9.4L12 12l4.6-2.6M12 12v5.2"/></svg></div>
       <div>
-        <h1 id="appTitle">جرد الأجهزة</h1>
-        <div class="sub">Asset Scanner</div>
+        <h1 id="appTitle">جرد الأصول التقنية</h1>
+        <div class="sub">Tech Asset Inventory</div>
       </div>
     </div>
     <div class="count"><b id="totalCount">0</b> <span id="deviceCountLabel">جهاز</span></div>
@@ -1108,7 +1108,7 @@ let currentLang = localStorage.getItem('assetScannerLang') === 'en' ? 'en' : 'ar
 
 const translations = {
   ar: {
-    appTitle:'جرد الأجهزة', device:'جهاز', logout:'تسجيل الخروج', startCamera:'تشغيل الكاميرا', stop:'إيقاف',
+    appTitle:'جرد الأصول التقنية', device:'جهاز', logout:'تسجيل الخروج', startCamera:'تشغيل الكاميرا', stop:'إيقاف',
     scannerEmptyTitle:'اضغط "تشغيل الكاميرا"', scannerEmptyNote:'سكان الرقم التسلسلي ثم رقم الأصل', records:'السجل',
     noRecords:'لا توجد أجهزة مسجلة بعد', loadingRecords:'جاري تحميل السجلات...', export:'تصدير Excel', clearAll:'مسح الكل',
     username:'اسم المستخدم', usernamePlaceholder:'اسم المستخدم', password:'الرقم السري', passwordPlaceholder:'8 أحرف على الأقل', login:'تسجيل الدخول',
@@ -1135,7 +1135,7 @@ const translations = {
     adminCreateTitle:'إنشاء حساب مستخدم', adminCreateNote:'أنشئ اسم مستخدم وحدد موقعه. لا يحتاج الموظف إلى بريد إلكتروني.', adminName:'اسم المستخدم', adminPassword:'رقم سري مؤقت', adminSite:'الموقع المخصص', adminCreate:'إنشاء الحساب وربطه بالموقع', managedUsersTitle:'الحسابات والمواقع', managedUsersNote:'يمكن للأدمن تغيير الرقم السري لأي حساب من هنا.', loadingSites:'جاري تحميل المواقع...', chooseAssignedSite:'اختر الموقع', loadingUsers:'جاري تحميل الحسابات...', noManagedUsers:'لا توجد حسابات بعد', adminRole:'أدمن', userRole:'مستخدم', noAssignedSite:'بلا موقع جرد', adminNoSite:'مسؤول النظام — جميع المواقع', createUserRequired:'أكمل اسم المستخدم والرقم السري والموقع', createUserSuccess:'تم إنشاء الحساب وربطه بالموقع', createUserFailed:'تعذّر إنشاء الحساب: ', usernameTaken:'اسم المستخدم مستخدم مسبقًا', newManagedPassword:'رقم سري جديد (8 أحرف على الأقل)', resetManagedPassword:'تغيير الرقم السري', resetManagedPasswordSuccess:'تم تغيير الرقم السري للحساب', resetManagedPasswordFailed:'تعذّر تغيير الرقم السري: ', profileLoadFailed:'تعذّر تحميل بيانات الحساب. تواصل مع مسؤول النظام.', allSites:'جميع المواقع', adminSitesOverview:'ملخص المواقع', adminAssets:'الأجهزة في النطاق المحدد', exportAdminInventory:'تصدير Excel', activeDevices:'نشط', returnedDevices:'مسترجع', noAssetsInScope:'لا توجد أجهزة في النطاق المحدد'
   },
   en: {
-    appTitle:'Asset Inventory', device:'devices', logout:'Sign out', startCamera:'Start camera', stop:'Stop',
+    appTitle:'Tech Asset Inventory', device:'devices', logout:'Sign out', startCamera:'Start camera', stop:'Stop',
     scannerEmptyTitle:'Tap “Start camera”', scannerEmptyNote:'Scan the serial number, then the asset number', records:'Records',
     noRecords:'No devices recorded yet', loadingRecords:'Loading records...', export:'Export Excel', clearAll:'Clear all',
     username:'Username', usernamePlaceholder:'Username', password:'Password', passwordPlaceholder:'At least 8 characters',
@@ -2499,7 +2499,7 @@ function exportInventoryRecords(exportRecords, scopeName) {
   const ws = XLSX.utils.json_to_sheet(data);
   ws['!cols'] = [{wch:5},{wch:18},{wch:25},{wch:18},{wch:25},{wch:22},{wch:25},{wch:12},{wch:30},{wch:22}];
   const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, ws, currentLang === 'ar' ? 'جرد الأجهزة' : 'Asset Inventory');
+  XLSX.utils.book_append_sheet(wb, ws, currentLang === 'ar' ? 'جرد الأصول التقنية' : 'Tech Asset Inventory');
   if (!wb.Workbook) wb.Workbook = {};
   if (!wb.Workbook.Views) wb.Workbook.Views = [{}];
   wb.Workbook.Views[0].RTL = currentLang === 'ar';
